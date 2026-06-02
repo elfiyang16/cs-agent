@@ -1,0 +1,14 @@
+[Acme Store Refund And Shipping Policy]
+
+1. Shipping
+- Orders paid before 2:00 PM are shipped on the same business day.
+- Standard shipping is $3. Orders of $50 or more qualify for free shipping.
+
+2. Refunds
+- Change-of-mind refunds are available only within 7 days of product delivery.
+- Opened or used products are not eligible for refund.
+- Refund requests must be submitted through support@example.test or the in-app support form.
+- Refund processing usually takes 3 to 5 business days after cancellation is accepted.
+
+3. Human Support
+- If you need a human agent, type "connect me to a human agent" in the chat.

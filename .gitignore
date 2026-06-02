@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables (Critical Security)
+.env
+
+# IDE Settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Eval Results (generated at runtime)
+eval/results.json
+eval/baseline-summary.json
+
+# Load test artifacts (generated at runtime)
+tests/load/tokens.json
+tests/load/result-summary.json
+
+# Database & Logs
+*.db
+*.sqlite3
+chroma_db/
+logs/
+*.log
+
+# Mac/Windows System files
+.DS_Store
+Thumbs.db
+
+# Local-only Windows dev scripts (not part of the project; macOS/Linux are primary)
+run_dev_windows.py
