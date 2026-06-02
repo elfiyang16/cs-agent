@@ -1,4 +1,4 @@
-# Agent Eval Customer Support Agent
+# Customer Support Agent
 
 FastAPI-based real-time customer support agent designed for experimenting with end-to-end LLM evaluation. Customers chat over WebSocket, and a LangChain tool-calling agent combines FAQ retrieval, order tools, Redis-backed chat history, PostgreSQL persistence, metrics, and an eval harness.
 
